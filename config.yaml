@@ -1,0 +1,32 @@
+topic: "штучний інтелект"
+
+rss_feeds:
+  - https://www.pravda.com.ua/rss/
+  - https://hromadske.ua/feed
+  - https://suspilne.media/rss/all.rss
+
+num_videos: 30
+
+language: uk
+
+tts_provider: elevenlabs
+
+voice: uk-UA-OstapNeural
+
+elevenlabs:
+  api_key: ""
+  voice_id: "pNInz6obpgDQGcFmaJgB"
+  model_id: "eleven_multilingual_v2"
+
+words_per_video: 85
+
+output_dir: output
+
+ai_images: true
+
+pexels_api_key: ""
+
+llm:
+  provider: groq
+  api_key: ""
+  model: meta-llama/llama-4-scout-17b-16e-instruct
